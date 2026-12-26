@@ -1,0 +1,13 @@
+PHONK KEYS - cómo obtener el VST3 para Windows
+
+1. Descomprime este ZIP.
+2. Crea una cuenta en github.com y un repositorio nuevo.
+3. "uploading an existing file": arrastra TODO el contenido de la carpeta PhonkKeys
+   (incluida .github) y pulsa "Commit changes".
+4. Abre la pestaña Actions y espera a que "Compilar VST3" termine en verde.
+5. Entra en esa ejecución y descarga PhonkKeys-VST3-Windows (sección Artifacts).
+6. Copia la carpeta "Phonk Keys.vst3" a C:\Program Files\Common Files\VST3
+7. FL Studio: Options > Manage plugins > Find installed plugins.
+
+Si no aparece la compilación: Add file > Create new file, nombre
+.github/workflows/build.yml, y pega el contenido de ese archivo.
